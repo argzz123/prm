@@ -281,7 +281,7 @@ export default function App() {
               <p className="font-serif text-xl sm:text-2xl italic font-light text-center lg:text-left">
                 <span className="hidden lg:inline">Наведите курсор на уровень,</span>
                 <span className="lg:hidden">Нажмите на уровень,</span>
-                <br/>чтобы познать его суть.
+                <br/>чтобы познать свою суть.
               </p>
             </motion.div>
           )}
